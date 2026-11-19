@@ -22,6 +22,7 @@ public class StoryLevelMenu : MonoBehaviour
 
         currentPage = GetPageNumber(playerData.lastUnlockedLevelID);
         coinText.Text = playerData.coinAmount.ToString();
+        if (currentPage > maxPage) currentPage = maxPage;
         OnPageChanged();
     }
 

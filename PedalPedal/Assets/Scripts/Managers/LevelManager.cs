@@ -1,5 +1,6 @@
 using ArabicTextSupport;
 using NUnit.Framework;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -12,6 +13,8 @@ public enum Characters
 
 public class LevelManager : MonoBehaviour
 {
+    [HideInInspector]
+    public int lastLevelNumber = 10;
     public LevelData levelData;
     public GameObject Controllers;
     public LevelTimer levelTimer;
@@ -45,6 +48,7 @@ public class LevelManager : MonoBehaviour
     [SerializeField] Image[] StarImageList;
     [SerializeField] Sprite falseStar;
     [SerializeField] Sprite trueStar;
+    [SerializeField] GameObject nextLevelButton;
 
     [Header("Stop Menu")]
     [SerializeField] Animator StopMenuAnimator;
@@ -193,6 +197,7 @@ public class LevelManager : MonoBehaviour
 
     private void GameOver()
     {
+        if (levelData.levelID == lastLevelNumber) nextLevelButton.SetActive(false);
         winWindowAnimator.SetBool("IsUp", true);
         // save data
         Database playerData = new Database();

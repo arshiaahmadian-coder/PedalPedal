@@ -3395,6 +3395,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 023a2d5c2612f954896136df48d5e959, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
+  lastLevelNumber: 10
   levelData: {fileID: 11400000, guid: 504e19fab7461594e875869b04dc4bbc, type: 2}
   Controllers: {fileID: 198217828992713761}
   levelTimer: {fileID: 8247526615298175435}
@@ -3426,6 +3427,7 @@ MonoBehaviour:
   - {fileID: 762626146367055805}
   falseStar: {fileID: -7411285912400642547, guid: 534724ff27d82384bb8da2ea3e572bff, type: 3}
   trueStar: {fileID: 16971183, guid: 534724ff27d82384bb8da2ea3e572bff, type: 3}
+  nextLevelButton: {fileID: 920450270595232726}
   StopMenuAnimator: {fileID: 2353020724365388475}
 --- !u!114 &8247526615298175435
 MonoBehaviour:
@@ -6146,12 +6148,17 @@ PrefabInstance:
       addedObject: {fileID: 6745722217711464597}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d66d08a4fa543d64faf337a8e3fc983f, type: 3}
+--- !u!1 &920450270595232726 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1271652245467899298, guid: d66d08a4fa543d64faf337a8e3fc983f, type: 3}
+  m_PrefabInstance: {fileID: 2117756556464133748}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &6012229221742251575 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 5623996209458255939, guid: d66d08a4fa543d64faf337a8e3fc983f, type: 3}
   m_PrefabInstance: {fileID: 2117756556464133748}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 920450270595232726}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8416ba49c3ca5274fadac7cc160dba02, type: 3}
