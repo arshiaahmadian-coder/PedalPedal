@@ -1,4 +1,5 @@
 using ArabicTextSupport;
+using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -15,6 +16,10 @@ public class LevelManager : MonoBehaviour
     public GameObject Controllers;
     public LevelTimer levelTimer;
     public ColideDetection playerColideDetection; // for colide number data 
+
+    [Header("Star Slider")]
+    [SerializeField] Slider starSlider;
+    [SerializeField] Image[] starsImageList;
 
     [Header("Letter Settings")]
     [SerializeField]  Characters letterSenderCharacter;
@@ -81,6 +86,11 @@ public class LevelManager : MonoBehaviour
             Invoke(nameof(ThrowLetter), 0.2f);
             cinemachineSmoothZoom.ForceZoom(-2.5f);
         }
+    }
+
+    private void Update()
+    {
+        UpdateStarSliderData();
     }
 
     public void PlayerReachedEndPoint()
@@ -191,9 +201,13 @@ public class LevelManager : MonoBehaviour
 
         levelTimer.StopTimer();
         winCanv.SetActive(true);
+
         int starNumber = 1;
-        if (levelTimer.seconds <= levelData.threeStarTime) starNumber = 3;
-        else if (levelTimer.seconds <= levelData.TwoStarTime) starNumber = 2;
+        float maxTime = levelData.LevelTime;
+        float currentTime = levelTimer.secondsF;
+        float persentage = ((maxTime - currentTime) / maxTime) * 100;
+        if (persentage >= 75) starNumber = 3;
+        else if (persentage >= 35) starNumber = 2;
 
         int coinCount = 10 * (starNumber - playerData.levelData[levelData.levelID]);
         if (coinCount < 0) coinCount = 0;
@@ -236,5 +250,17 @@ public class LevelManager : MonoBehaviour
     public void ResumGame()
     {
         StopMenuAnimator.SetBool("IsOpen", false);
+    }
+
+    public void UpdateStarSliderData()
+    {
+        // 75% = 3 stars | 35% = 2 star | 1 star
+        float maxTime = levelData.LevelTime;
+        float currentTime = levelTimer.secondsF;
+        float persentage = ((maxTime - currentTime) / maxTime) * 100; 
+
+        starSlider.value = persentage < 0 ? 0 : persentage;
+        starsImageList[2].sprite = persentage >= 75 ? trueStar : falseStar;
+        starsImageList[1].sprite = persentage >= 35 ? trueStar : falseStar;
     }
 }

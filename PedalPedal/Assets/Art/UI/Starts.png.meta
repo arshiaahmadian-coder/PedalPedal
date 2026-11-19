@@ -148,10 +148,10 @@ TextureImporter:
       name: Starts_0
       rect:
         serializedVersion: 2
-        x: 15
-        y: 175
-        width: 470
-        height: 151
+        x: 219
+        y: 570
+        width: 1134
+        height: 359
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

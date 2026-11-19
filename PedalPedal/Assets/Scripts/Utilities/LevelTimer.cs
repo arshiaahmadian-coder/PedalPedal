@@ -3,8 +3,8 @@ using UnityEngine;
 
 public class LevelTimer : MonoBehaviour
 {
-    [SerializeField] private TMP_Text timerTxt;
     public int seconds; // for data saving and record
+    public float secondsF; // for data saving and record
     public string timeStr;
 
     private bool isStoped = true;
@@ -20,6 +20,7 @@ public class LevelTimer : MonoBehaviour
         if (isStoped) return;
 
         timer += Time.deltaTime;
+        secondsF += Time.deltaTime;
 
         if (timer >= 1) { // one second passed
             sec += 1;
@@ -37,6 +38,7 @@ public class LevelTimer : MonoBehaviour
 
     public void ResetTimer() 
     {
+        secondsF = 0;
         seconds = 0;
         min = 0;
         sec = 0;
@@ -60,7 +62,5 @@ public class LevelTimer : MonoBehaviour
         minStr = (min + "").Length == 1 ? "0" + min : min + "";
 
         timeStr =  minStr + ":" + secStr;
-
-        timerTxt.text = timeStr;
     }
 }

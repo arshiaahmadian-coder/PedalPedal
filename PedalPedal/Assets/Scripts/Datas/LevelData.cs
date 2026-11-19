@@ -4,8 +4,7 @@ using UnityEngine;
 public class LevelData : ScriptableObject
 {
     public int levelID;
-    public int threeStarTime;
-    public int TwoStarTime;
+    public int LevelTime;
     public string latterMessage;
     public bool hasStartDialog;
     public DialogData dialogData;
