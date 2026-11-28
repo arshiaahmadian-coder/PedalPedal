@@ -64,7 +64,8 @@ public class LevelManager : MonoBehaviour
             SaveLoadManager.GetInstnce().Load(playerData, SaveLoadManager.GetInstnce().DataFileName);
         else SaveLoadManager.GetInstnce().Save(playerData, SaveLoadManager.GetInstnce().DataFileName);
 
-        FindFirstObjectByType<PlayerSkinController>().ChangeSkin(playerData.selectedSkinID);
+        FindFirstObjectByType<PlayerSkinController>().
+            ChangeSkin(playerData.selectedSkinID, playerData.selectedSkinGenderType);
     }
 
     private void Start()
@@ -250,11 +251,13 @@ public class LevelManager : MonoBehaviour
     public void StopGame()
     {
         StopMenuAnimator.SetBool("IsOpen", true);
+        levelTimer.StopTimer();
     }
 
     public void ResumGame()
     {
         StopMenuAnimator.SetBool("IsOpen", false);
+        levelTimer.StartTimer();
     }
 
     public void UpdateStarSliderData()

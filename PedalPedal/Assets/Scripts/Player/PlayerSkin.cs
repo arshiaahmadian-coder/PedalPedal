@@ -4,6 +4,11 @@ using UnityEngine;
 public class PlayerSkin : ScriptableObject
 {
     public int ID;
-    public Sprite leftCharacter;
-    public Sprite rightCharacter;
+    public bool multyGender = true;
+
+    public Sprite skinOverView;
+    public Sprite[] boySkin;
+    public Sprite[] GirlSkin;
+
+    public Vector2 boyGirlIndex;
 }

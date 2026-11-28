@@ -25,6 +25,10 @@ public class ShopManager : MonoBehaviour
     [SerializeField] ArabicUIText ButtonText;
     [SerializeField] ArabicUIText coinAmountText;
 
+    [Header("Gender selecting")]
+    [SerializeField] Image[] genderBtnBGs;
+    [SerializeField] Sprite[] genderBtnBGSprites;
+
     private static ShopManager Instance;
 
     public static ShopManager GetInstance()
@@ -40,12 +44,16 @@ public class ShopManager : MonoBehaviour
 
         OnSkinCardClicked(playerData.selectedSkinID);
 
+        genderBtnBGs[0].sprite = playerData.selectedSkinGenderType == 0 ? genderBtnBGSprites[0] : genderBtnBGSprites[1];
+        genderBtnBGs[1].sprite = playerData.selectedSkinGenderType == 1 ? genderBtnBGSprites[0] : genderBtnBGSprites[1];
+        genderBtnBGs[2].sprite = playerData.selectedSkinGenderType == 2 ? genderBtnBGSprites[0] : genderBtnBGSprites[1];
+
         UpdateCoinAmount();
     }
 
     public void OnSkinCardClicked(int skinID)
     {
-        playerSkinController.ChangeSkin(skinID);
+        playerSkinController.ChangeSkin(skinID, playerData.selectedSkinGenderType);
         selectedSkinID = skinID;
 
         OnDataChanged?.Invoke();
@@ -149,5 +157,19 @@ public class ShopManager : MonoBehaviour
         if (SaveLoadManager.CheckFileExists(SaveLoadManager.GetInstnce().DataFileName))
             SaveLoadManager.GetInstnce().Load(playerData, SaveLoadManager.GetInstnce().DataFileName);
         else SaveLoadManager.GetInstnce().Save(playerData, SaveLoadManager.GetInstnce().DataFileName);
+    }
+
+    public void OnGenderSelectClicked(int genderType)
+    {
+        // change player skin
+        playerSkinController.ChangeSkin(selectedSkinID, genderType);
+        // change button BG
+        genderBtnBGs[0].sprite = genderType == 0 ? genderBtnBGSprites[0] : genderBtnBGSprites[1];
+        genderBtnBGs[1].sprite = genderType == 1 ? genderBtnBGSprites[0] : genderBtnBGSprites[1];
+        genderBtnBGs[2].sprite = genderType == 2 ? genderBtnBGSprites[0] : genderBtnBGSprites[1];
+        // save data
+        playerData.selectedSkinGenderType = genderType;
+        SaveData();
+        OnDataChanged?.Invoke();
     }
 }

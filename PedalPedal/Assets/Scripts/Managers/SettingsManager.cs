@@ -4,7 +4,7 @@ public class SettingsManager : MonoBehaviour
 {
     private static SettingsManager Instance;
 
-    public float volumeMaster = 1;
+    public float volumeMaster { get; private set; }
     private Database playerData;
 
     private void Awake() 

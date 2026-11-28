@@ -1454,6 +1454,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: ads btn
       objectReference: {fileID: 0}
+    - target: {fileID: 1271652245467899298, guid: d66d08a4fa543d64faf337a8e3fc983f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1593194696679603533, guid: d66d08a4fa543d64faf337a8e3fc983f, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -2119,6 +2123,7 @@ MonoBehaviour:
     coinAmount: 0
     highestScore: 0
     selectedSkinID: 0
+    selectedSkinGenderType: 0
     lastUnlockedLevelID: 1
     hasFollowed: 0
     ownedSkins: 00000000

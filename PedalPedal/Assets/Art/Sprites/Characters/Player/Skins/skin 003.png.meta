@@ -1,0 +1,394 @@
+fileFormatVersion: 2
+guid: d9ee41a3ecdb1e24e8d04be01a48a5f3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3760653877817317406
+    second: skin 003_0
+  - first:
+      213: 2893957584916929619
+    second: skin 003_1
+  - first:
+      213: -3438702565616938040
+    second: skin 003_2
+  - first:
+      213: -4663999147218273082
+    second: skin 003_3
+  - first:
+      213: -6199951357620747589
+    second: skin 003_4
+  - first:
+      213: -8349594056434436841
+    second: skin 003_5
+  - first:
+      213: -8297942218004311700
+    second: skin 003_6
+  - first:
+      213: 9007043173317264313
+    second: skin 003_7
+  - first:
+      213: -4301911629068534687
+    second: skin 003_8
+  - first:
+      213: -1319736419072920839
+    second: skin 003_9
+  - first:
+      213: -6445467823233257975
+    second: skin 003_10
+  - first:
+      213: 960692977172649767
+    second: skin 003_11
+  - first:
+      213: -6599893448353244906
+    second: skin 003_12
+  - first:
+      213: -1644556001350086494
+    second: skin 003_13
+  - first:
+      213: 1966325198542923463
+    second: skin 003_14
+  - first:
+      213: -7198720787238596067
+    second: skin 003_15
+  - first:
+      213: 7573968753372590236
+    second: skin 003_16
+  - first:
+      213: -7917953544994151910
+    second: skin 003_17
+  - first:
+      213: 9084143258408250060
+    second: skin 003_18
+  - first:
+      213: -1933260831739871127
+    second: skin 003_19
+  - first:
+      213: -333696294296437856
+    second: skin 003_20
+  - first:
+      213: 3530051308089914326
+    second: skin 003_21
+  - first:
+      213: 6830536178330982043
+    second: skin 003_22
+  - first:
+      213: -2099572062735845824
+    second: skin 003_23
+  - first:
+      213: 360853901299299821
+    second: skin 003_24
+  - first:
+      213: -7750401402684608699
+    second: skin 003_25
+  - first:
+      213: -5890069240560108757
+    second: skin 003_26
+  - first:
+      213: 5996313891557915497
+    second: skin 003_27
+  - first:
+      213: 638813433022272245
+    second: skin 003_28
+  - first:
+      213: -3275363058737712222
+    second: skin 003_29
+  - first:
+      213: 3939129407740807473
+    second: skin 003_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 310
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skin overview
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 754
+        width: 751
+        height: 516
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e181f7ee6c6803430800000000000000
+      internalID: 3760653877817317406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: male 1
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 434
+        width: 237
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0aec1ffc93196340a994d0e72d5d3ff
+      internalID: -479171895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: male 2
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 434
+        width: 229
+        height: 297
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e3f4d540f4d25f489ceb9eafa8eeed8
+      internalID: 194235842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female 1
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 70
+        width: 255
+        height: 289
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c344e8c6a7d664cb85c24f713671c5
+      internalID: -410431435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: female 2
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 70
+        width: 224
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78e34bf93e0727d45b1ce69d5c2fc319
+      internalID: -797268404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a8091c4e3e17238419d914b5018c12a1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      female 1: -410431435
+      female 2: -797268404
+      male 1: -479171895
+      male 2: 194235842
+      skin 003_1: 2893957584916929619
+      skin 003_10: -6445467823233257975
+      skin 003_11: 960692977172649767
+      skin 003_12: -6599893448353244906
+      skin 003_13: -1644556001350086494
+      skin 003_14: 1966325198542923463
+      skin 003_15: -7198720787238596067
+      skin 003_16: 7573968753372590236
+      skin 003_17: -7917953544994151910
+      skin 003_18: 9084143258408250060
+      skin 003_19: -1933260831739871127
+      skin 003_2: -3438702565616938040
+      skin 003_20: -333696294296437856
+      skin 003_21: 3530051308089914326
+      skin 003_22: 6830536178330982043
+      skin 003_23: -2099572062735845824
+      skin 003_24: 360853901299299821
+      skin 003_25: -7750401402684608699
+      skin 003_26: -5890069240560108757
+      skin 003_27: 5996313891557915497
+      skin 003_28: 638813433022272245
+      skin 003_29: -3275363058737712222
+      skin 003_3: -4663999147218273082
+      skin 003_30: 3939129407740807473
+      skin 003_4: -6199951357620747589
+      skin 003_5: -8349594056434436841
+      skin 003_6: -8297942218004311700
+      skin 003_7: 9007043173317264313
+      skin 003_8: -4301911629068534687
+      skin 003_9: -1319736419072920839
+      skin overview: 3760653877817317406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

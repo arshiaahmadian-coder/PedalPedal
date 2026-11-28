@@ -7,6 +7,7 @@ public class Database
     public int coinAmount;
     public int highestScore;
     public int selectedSkinID;
+    public int selectedSkinGenderType;
     public int lastUnlockedLevelID;
     public bool hasFollowed;
 

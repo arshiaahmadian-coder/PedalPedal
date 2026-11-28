@@ -1,0 +1,371 @@
+fileFormatVersion: 2
+guid: 0ae832e173140854084634759a042b14
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3735007941128129547
+    second: gender icons_0
+  - first:
+      213: -2513960495030142100
+    second: gender icons_1
+  - first:
+      213: 514277284914444648
+    second: gender icons_2
+  - first:
+      213: 4029791930554910994
+    second: gender icons_3
+  - first:
+      213: 7383323468776926684
+    second: gender icons_4
+  - first:
+      213: -6364762055796422816
+    second: gender icons_5
+  - first:
+      213: -3781283474242848273
+    second: gender icons_6
+  - first:
+      213: -8152202332404819469
+    second: gender icons_7
+  - first:
+      213: 1869056764976152029
+    second: gender icons_8
+  - first:
+      213: 7209510638790115448
+    second: gender icons_9
+  - first:
+      213: 2775062742012762220
+    second: gender icons_10
+  - first:
+      213: 8817282987464390828
+    second: gender icons_11
+  - first:
+      213: 30651761544288820
+    second: gender icons_12
+  - first:
+      213: -2214353731371106261
+    second: gender icons_13
+  - first:
+      213: 6570011769769437311
+    second: gender icons_14
+  - first:
+      213: -5807589076022100428
+    second: gender icons_15
+  - first:
+      213: 6297946266795062824
+    second: gender icons_16
+  - first:
+      213: 1553010172032453604
+    second: gender icons_17
+  - first:
+      213: -7498517990929849925
+    second: gender icons_18
+  - first:
+      213: 8876663744645991622
+    second: gender icons_19
+  - first:
+      213: 2751271368289938386
+    second: gender icons_20
+  - first:
+      213: -3655606293272960339
+    second: gender icons_21
+  - first:
+      213: 4031727434643733171
+    second: gender icons_22
+  - first:
+      213: -3617124950916359309
+    second: gender icons_23
+  - first:
+      213: -8801169932030141535
+    second: gender icons_24
+  - first:
+      213: -2487230343717700248
+    second: gender icons_25
+  - first:
+      213: -2305853126371141486
+    second: gender icons_26
+  - first:
+      213: 2679700467420128056
+    second: gender icons_27
+  - first:
+      213: -6243132913720703906
+    second: gender icons_28
+  - first:
+      213: -4483032278807769749
+    second: gender icons_29
+  - first:
+      213: 8028263878505824864
+    second: gender icons_30
+  - first:
+      213: 7865846258540098821
+    second: gender icons_31
+  - first:
+      213: -7876083279082901019
+    second: gender icons_32
+  - first:
+      213: -6010942011119315653
+    second: gender icons_33
+  - first:
+      213: 3250257481277225654
+    second: gender icons_34
+  - first:
+      213: -7571840344137614794
+    second: gender icons_35
+  - first:
+      213: 812297827125281816
+    second: gender icons_36
+  - first:
+      213: -495814697311744800
+    second: gender icons_37
+  - first:
+      213: -8551469055839589938
+    second: gender icons_38
+  - first:
+      213: 362417914161326979
+    second: gender icons_39
+  - first:
+      213: 3501912019168030361
+    second: gender icons_40
+  - first:
+      213: 3136039465971791186
+    second: gender icons_41
+  - first:
+      213: 1118695386413801256
+    second: gender icons_42
+  - first:
+      213: 5957393756924799022
+    second: gender icons_43
+  - first:
+      213: -6241299023066299882
+    second: gender icons_44
+  - first:
+      213: 72107763790673019
+    second: gender icons_45
+  - first:
+      213: 5566343241200150042
+    second: gender icons_46
+  - first:
+      213: 5931592277336392091
+    second: gender icons_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gender icons_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c843cfee965d330800000000000000
+      internalID: 3735007941128129547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gender icons_1
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bfc52df3e9c1dd0800000000000000
+      internalID: -2513960495030142100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gender icons_2
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 724
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869b0634774132700800000000000000
+      internalID: 514277284914444648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 079ee36c1a577ee409bfb1f80291d6d1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":1.0},"gridSpriteSize":{"x":724.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      gender icons_0: 3735007941128129547
+      gender icons_1: -2513960495030142100
+      gender icons_2: 514277284914444648
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

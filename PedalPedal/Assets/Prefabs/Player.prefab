@@ -180,7 +180,7 @@ SpriteRenderer:
   m_Size: {x: 0.59166664, y: 0.85}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!1 &1489632527806725016
 GameObject:
@@ -271,7 +271,7 @@ SpriteRenderer:
   m_Size: {x: 0.59166664, y: 0.85}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!1 &1499423504400509966
 GameObject:
@@ -395,7 +395,7 @@ SpriteRenderer:
   m_Size: {x: 0.59166664, y: 0.85}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!1 &1903119671679621766
 GameObject:
@@ -890,7 +890,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSkinController
   playerSkins:
   - {fileID: 11400000, guid: d860b5870ebd4224cb877c53998acfb1, type: 2}
-  - {fileID: 11400000, guid: e0d93527d242dae40b5e27c119f545ef, type: 2}
+  - {fileID: 11400000, guid: 5e7dda050a88a234fb3c71ce64877dc0, type: 2}
+  - {fileID: 11400000, guid: ea0483a1affa3794799f1b18d59462cf, type: 2}
+  - {fileID: 11400000, guid: 51274d64a5c887e448a2d2e56f6007fd, type: 2}
+  - {fileID: 11400000, guid: 8bdb578b5f95d4e41b4aaa3dd7150a54, type: 2}
+  - {fileID: 11400000, guid: 6a1149716ee18174eb39cb8321e4d090, type: 2}
+  - {fileID: 11400000, guid: c3c0c206179168a46933752b0157d0ab, type: 2}
+  - {fileID: 11400000, guid: 28315af06ed6db8419c4b42597e93c6d, type: 2}
   LeftCharRenderer1: {fileID: 6518868534714508967}
   LeftCharRenderer2: {fileID: 7022228489635737603}
   RightCharRenderer1: {fileID: 9175627745693651224}
@@ -1435,7 +1441,7 @@ SpriteRenderer:
   m_Size: {x: 0.59166664, y: 0.85}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 1
+  m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
 --- !u!1 &5885204408108022478
 GameObject:

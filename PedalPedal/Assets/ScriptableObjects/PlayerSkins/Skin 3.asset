@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb0296b52c921a543842b9a842e72a77, type: 3}
+  m_Name: Skin 3
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerSkin
+  ID: 2
+  multyGender: 1
+  skinOverView: {fileID: 3760653877817317406, guid: d9ee41a3ecdb1e24e8d04be01a48a5f3, type: 3}
+  boySkin:
+  - {fileID: -479171895, guid: d9ee41a3ecdb1e24e8d04be01a48a5f3, type: 3}
+  - {fileID: 194235842, guid: d9ee41a3ecdb1e24e8d04be01a48a5f3, type: 3}
+  GirlSkin:
+  - {fileID: -410431435, guid: d9ee41a3ecdb1e24e8d04be01a48a5f3, type: 3}
+  - {fileID: -797268404, guid: d9ee41a3ecdb1e24e8d04be01a48a5f3, type: 3}
+  boyGirlIndex: {x: 0, y: 1}

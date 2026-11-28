@@ -12,6 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cb0296b52c921a543842b9a842e72a77, type: 3}
   m_Name: Skin 1
   m_EditorClassIdentifier: Assembly-CSharp::PlayerSkin
-  ID: 1
-  leftCharacter: {fileID: -6340107781008863396, guid: cdd8d1aaecc90d44abe08d504581d143, type: 3}
-  rightCharacter: {fileID: 1296693804765971489, guid: cdd8d1aaecc90d44abe08d504581d143, type: 3}
+  ID: 0
+  multyGender: 1
+  skinOverView: {fileID: -3824023389094939026, guid: 52c5c93bc6bf47345b00da5148e098a2, type: 3}
+  boySkin:
+  - {fileID: -1483316116, guid: 52c5c93bc6bf47345b00da5148e098a2, type: 3}
+  - {fileID: 1626445719, guid: 52c5c93bc6bf47345b00da5148e098a2, type: 3}
+  GirlSkin:
+  - {fileID: 1598844897, guid: 52c5c93bc6bf47345b00da5148e098a2, type: 3}
+  - {fileID: -38950982, guid: 52c5c93bc6bf47345b00da5148e098a2, type: 3}
+  boyGirlIndex: {x: 0, y: 1}
