@@ -22,6 +22,7 @@ public class PlayerController : MonoBehaviour
     private void Awake()
     {
         instance = this;
+        DebugManager.instance.enableRuntimeUI = false;
     }
 
     public void PaddleNE() {
