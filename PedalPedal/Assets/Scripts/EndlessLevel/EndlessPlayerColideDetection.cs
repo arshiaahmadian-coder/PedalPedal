@@ -12,6 +12,7 @@ public class EndlessPlayerColideDetection : MonoBehaviour
 
     public event Action OnCollide;
     public int colideAmount;
+    public SharkController shark;
 
     private Vector3 playerStartPos;
 
@@ -24,6 +25,7 @@ public class EndlessPlayerColideDetection : MonoBehaviour
     {
         if (other.gameObject.layer == 3 && playerController.canPaddle)
         {
+            shark.StopMovement();
             if (OnCollide != null) OnCollide();
             playerController.canPaddle = false;
             screenShake.Shake(1.2f, 1.2f, 0.2f);

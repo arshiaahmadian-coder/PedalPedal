@@ -97,7 +97,6 @@ public class ChunkController : MonoBehaviour
 
         _initialized = true;
 
-        // Initialize each chunk only once.
         for (int i = 0; i < _orderedChunks.Length; i++)
         {
             ChunkData chunk = _orderedChunks[i];
@@ -108,8 +107,8 @@ public class ChunkController : MonoBehaviour
             chunk.rowHeight = 0f;
             chunk.generatedDifficulty = 0;
 
-            // Keep the starting chunk empty.
-            if (i == MiddleIndex)
+            // Keep the starting chunk and all lower chunks empty.
+            if (i <= MiddleIndex)
                 continue;
 
             RegenerateChunk(

@@ -1,3 +1,4 @@
+using System.Dynamic;
 using ArabicTextSupport;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -145,6 +146,7 @@ public class EndlessLevelManager : MonoBehaviour
 
     public void GameOver()
     {
+        shark.StopMovement();
         bool newRecord = false;
 
         // save data
