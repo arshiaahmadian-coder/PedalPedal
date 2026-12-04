@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8567475417806342466}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Prpps
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -75,7 +75,7 @@ GameObject:
   - component: {fileID: 8124132125279762953}
   - component: {fileID: 4326963212891520258}
   - component: {fileID: 7401701498838498118}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Ground Left
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -243,7 +243,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8124795467414801817}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Prpps
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -276,7 +276,7 @@ GameObject:
   - component: {fileID: 3018883037135954112}
   - component: {fileID: 1652769498925216890}
   - component: {fileID: 9096673886125696998}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Ground Right
   m_TagString: Untagged
   m_Icon: {fileID: 0}

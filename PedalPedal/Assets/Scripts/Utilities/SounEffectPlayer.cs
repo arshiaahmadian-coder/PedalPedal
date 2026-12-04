@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class SounEffectPlayer : MonoBehaviour
 {
-    [SerializeField] private AudioClip[] audioClips;
+    public AudioClip[] audioClips;
     [SerializeField] private float pitchRatio;
 
     public void PlaySoundEffect()

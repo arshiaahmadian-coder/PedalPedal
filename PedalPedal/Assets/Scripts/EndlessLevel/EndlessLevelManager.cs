@@ -1,4 +1,3 @@
-using System.Runtime.CompilerServices;
 using ArabicTextSupport;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -7,11 +6,15 @@ public class EndlessLevelManager : MonoBehaviour
 {
     public static EndlessLevelManager instance;
 
+    public SharkController shark;
+
     [Header("Game Over Window")]
     [SerializeField] private Animator GameOverWindowAnimator;
     [SerializeField] private ArabicUIText WindowTitleText;
     [SerializeField] private ArabicUIText CoinAmountText;
     [SerializeField] private ArabicUIText ScoreAmountText;
+    [SerializeField] private SounEffectPlayer GameOverSoundEffectPlayer;
+    [SerializeField] private AudioClip loseSound;
 
     [Header("Player")]
     [SerializeField] private Transform player;
@@ -131,19 +134,18 @@ public class EndlessLevelManager : MonoBehaviour
     public void StopGame()
     {
         StopMenuAnimator.SetBool("IsOpen", true);
+        shark.StopMovement();
     }
 
     public void ResumGame()
     {
         StopMenuAnimator.SetBool("IsOpen", false);
+        shark.ResumeMovement();
     }
 
     public void GameOver()
     {
         bool newRecord = false;
-
-        // open game over window
-        GameOverWindowAnimator.SetBool("IsUp", true);
 
         // save data
         if (_isDataSaved)
@@ -166,7 +168,7 @@ public class EndlessLevelManager : MonoBehaviour
         {
             playerData.highestScore = scoreCounter.Score;
             newRecord = true;
-        }
+        } else GameOverSoundEffectPlayer.audioClips[0] = loseSound;
 
         // Save updated data.
         saveManager.Save(playerData, saveManager.DataFileName);
@@ -182,5 +184,8 @@ public class EndlessLevelManager : MonoBehaviour
 
         ScoreAmountText.Text = scoreCounter.Score.ToSafeString();
         CoinAmountText.Text = scoreCounter.CoinAmount.ToSafeString();
+
+        // open game over window
+        GameOverWindowAnimator.SetBool("IsUp", true);
     }
 }
