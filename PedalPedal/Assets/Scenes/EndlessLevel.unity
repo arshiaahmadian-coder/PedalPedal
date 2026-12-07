@@ -3950,11 +3950,11 @@ MonoBehaviour:
   player: {fileID: 689836096}
   scoreCounter: {fileID: 777609478}
   chunkController: {fileID: 1171133470}
-  maxDifficultyScore: 7500
+  maxDifficultyScore: 8000
   minObstacleCount: 1
-  maxObstacleCount: 7
+  maxObstacleCount: 8
   minDifficultyBudget: 1
-  maxDifficultyBudget: 24
+  maxDifficultyBudget: 30
   StopMenuAnimator: {fileID: 108957143}
 --- !u!4 &777609477
 Transform:
@@ -7690,9 +7690,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SharkController
   player: {fileID: 689836096}
-  minSpeed: 3.5
-  maxSpeed: 6
-  maxDistance: 10
+  minSpeed: 3
+  maxSpeed: 10
+  maxDistance: 6
 --- !u!50 &2007010318
 Rigidbody2D:
   serializedVersion: 5
