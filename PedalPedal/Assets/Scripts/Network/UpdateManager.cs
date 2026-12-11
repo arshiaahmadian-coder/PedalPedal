@@ -120,6 +120,6 @@ public class UpdateManager : MonoBehaviour
     public void UpdateGame()
     {
         Application.OpenURL(
-            "https://cafebazaar.ir/app/" + Application.identifier);
+            "https://cafebazaar.ir/app/com.ArshiaGames.ZallAndRudabeh");
     }
 }
