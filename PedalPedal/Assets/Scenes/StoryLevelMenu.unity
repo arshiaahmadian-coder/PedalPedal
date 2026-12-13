@@ -2118,7 +2118,7 @@ MonoBehaviour:
   animator: {fileID: 1547322797}
   coinText: {fileID: 719655441}
   currentPage: 1
-  maxPage: 2
+  maxPage: 4
   playerData:
     coinAmount: 0
     highestScore: 0
