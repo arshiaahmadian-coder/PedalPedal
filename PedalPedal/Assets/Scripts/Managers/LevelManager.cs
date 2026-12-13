@@ -14,7 +14,7 @@ public enum Characters
 public class LevelManager : MonoBehaviour
 {
     [HideInInspector]
-    public int lastLevelNumber = 10;
+    public int lastLevelNumber = 20;
     public LevelData levelData;
     public GameObject Controllers;
     public LevelTimer levelTimer;
@@ -162,7 +162,7 @@ public class LevelManager : MonoBehaviour
     }
 
     private void LetterOnMidPoint() {
-        letterThrower.spriteRenderer.sortingOrder = playerHasLatter ? 8 : 20;
+        letterThrower.spriteRenderer.sortingOrder = playerHasLatter ? 8 : 1000000;
     }
 
     private void LetterOnComplete() {
