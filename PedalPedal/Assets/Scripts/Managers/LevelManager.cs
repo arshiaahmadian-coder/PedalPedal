@@ -13,8 +13,6 @@ public enum Characters
 
 public class LevelManager : MonoBehaviour
 {
-    [HideInInspector]
-    public int lastLevelNumber = 20;
     public LevelData levelData;
     public GameObject Controllers;
     public LevelTimer levelTimer;
@@ -198,7 +196,9 @@ public class LevelManager : MonoBehaviour
 
     private void GameOver()
     {
-        if (levelData.levelID == lastLevelNumber) nextLevelButton.SetActive(false);
+        // if (levelData.levelID == lastLevelNumber) nextLevelButton.SetActive(false);
+        // else nextLevelButton.SetActive(true);
+
         winWindowAnimator.SetBool("IsUp", true);
         // save data
         Database playerData = new Database();
