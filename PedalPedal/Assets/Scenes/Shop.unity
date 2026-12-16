@@ -1621,7 +1621,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 118998467402662627, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: onClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_IntArgument
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 118998467402662627, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: onClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -1653,7 +1653,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5698765532290197477, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: skinID
-      value: 7
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5818346521030947182, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: m_SizeDelta.y
@@ -2486,8 +2486,8 @@ RectTransform:
   - {fileID: 1779783083}
   - {fileID: 1054593673}
   - {fileID: 1746602373}
-  - {fileID: 1756570428}
   - {fileID: 940413684}
+  - {fileID: 1756570428}
   m_Father: {fileID: 1245360002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
@@ -3708,7 +3708,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 118998467402662627, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: onClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_IntArgument
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 118998467402662627, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: onClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -3740,7 +3740,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5698765532290197477, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: skinID
-      value: 6
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 5818346521030947182, guid: 4efd87c50ff8c6a40912a09ee2894632, type: 3}
       propertyPath: m_SizeDelta.y
